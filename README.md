@@ -274,6 +274,10 @@ Errors are returned as:
 { "status": "fail", "message": "..." }
 ```
 
+## Contributors
+
+- **Demiana Alkess Antonious** ([@Demiana0-0Antonious](https://github.com/Demiana0-0Antonious)) — built and trained the machine-learning models behind the insights: water status (XGBoost), crop health (XGBoost), and salinity risk (LightGBM).
+
 ## Current State / Known Gaps
 
 - **Signup OTP is disabled.** In `authController.signup` the OTP generation, hashing, and email sending are commented out, so users are created immediately and `isConfirmed` defaults to `true`. The `/confirm-email` endpoint is implemented but only works if an OTP was actually stored.
